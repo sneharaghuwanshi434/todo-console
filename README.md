@@ -12,12 +12,6 @@ basic programming logic and data structures.
 ## Technologies Used
 - Java (Arraylist)
 
-## How to Run
-1. Compile the program:
-   g++ main.cpp -o todo
-2. Run:
-   ./todo
-
 ## Sample Output
 1. Add Task
 2. View Tasks
